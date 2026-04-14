@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1776177439 source:c:\users\user\desktop\falling_pink_flowers\main.cpp
+	<raylib.h>
+	<vector>
+	<cmath>
+
